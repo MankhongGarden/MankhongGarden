@@ -75,6 +75,7 @@ Everything here was proven on live products first (LINE bots with real users, Th
 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) | [#1591](https://github.com/PyThaiNLP/pythainlp/pull/1591) | New lookup that gives the Thai name of a Thai character or mark |
 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) | [#1597](https://github.com/PyThaiNLP/pythainlp/pull/1597) | Drops Python 3.9 so CI passes again on the new `ubuntu-latest` runner, and moves Bandit to Python 3.14 |
 | [dundee/gdu](https://github.com/dundee/gdu) | [#737](https://github.com/dundee/gdu/pull/737) | Windows shows real disk usage by default, so OneDrive online-only files count as 0 instead of their full size |
+| [dundee/gdu](https://github.com/dundee/gdu) | [#784](https://github.com/dundee/gdu/pull/784) | `--no-cross` (`-x`) works on Windows instead of failing with "Only Linux platform is supported" (shipped in v6.0.0) |
 
 ---
 
